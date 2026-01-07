@@ -1,0 +1,23 @@
+[
+  {
+    "Nombre": "Yassuo",
+    "Rol": "Peleador",
+    "Dificultad": "Alta",
+    "Historia": "Loquito del viento.",
+    "id": "a4fa606b-16d4-4587-8814-10a2cfc32430"
+  },
+  {
+    "Nombre": "Yassuo",
+    "Rol": "Peleador",
+    "Dificultad": "Media",
+    "Historia": "Que cosa extraña.",
+    "id": "847f9b6c-6a7a-4a67-b2c9-cd8821d4408c"
+  },
+  {
+    "Nombre": "Darius",
+    "Rol": "Peleador",
+    "Dificultad": "Media",
+    "Historia": "RENEGADO DE LA JUSTICA.",
+    "id": "ad4f3133-4f6e-4ad1-aa37-79f92e60e39b"
+  }
+]

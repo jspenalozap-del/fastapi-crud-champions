@@ -1,0 +1,14 @@
+1 crear un servicio rest con python y fastapi que permita hacer operaciones CRUD en el archivo data.json
+2 el servicio de crear es un servicio post 
+3 el servicio leer es un servicio get
+4 el servicio update es un servicio put 
+5 la operacion delete es un servicio delete
+
+Ejemplo
+post url
+body = {
+            "Nombre": "Yassuo",
+            "Rol": "Peleador",
+            "Dificultad": "Alta",
+            "Historia": "Loquito del viento."
+        }
